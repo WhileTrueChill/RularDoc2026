@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RURALDOC AI - Aapka Virtual Health Sahayak</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div id="app">
+
+    <div id="header">
+      <div id="header-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round">
+          <path d="M22 12h-4l-3 9L9 3l-3 9H2" />
+        </svg>
+      </div>
+      <div id="header-text">
+        <h2>RURALDOC AI</h2>
+        <p>Aapka virtual health sahayak</p>
+      </div>
+      <div id="status-dot"></div>
+    </div>
+
+    <div id="quick-chips">
+      <div class="chip" onclick="quickSend('Mujhe bukhar hai')">🌡 Bukhar / Fever</div>
+      <div class="chip" onclick="quickSend('Pet mein dard hai')">🤢 Pet Dard</div>
+      <div class="chip" onclick="quickSend('Sar mein dard hai')">🤕 Sar Dard</div>
+      <div class="chip" onclick="quickSend('Khansi aur sardi hai')">🤧 Khansi / Sardi</div>
+      <div class="chip" onclick="quickSend('Seene mein dard ho raha hai')">❤️ Seene mein dard</div>
+      <div class="chip" onclick="quickSend('First aid ki zarurat hai')">🩹 First Aid</div>
+    </div>
+
+    <div id="messages">
+      <div class="msg bot">
+        <div class="avatar">RD</div>
+        <div>
+          <div class="bubble">
+            Namaste! 🙏 Main <strong>RURALDOC AI</strong> hoon — aapka virtual health sahayak.<br><br>
+            Aap mujhse apni takleef, symptoms, ya health se judi koi bhi baat share kar sakte hain.
+            Main aapki madad karne ki koshish karunga.<br><br>
+            Bataiye — aaj aap kaisa feel kar rahe hain?
+          </div>
+          <div class="disclaimer">RURALDOC AI • Aapki sehat, hamari zimmedari</div>
+        </div>
+      </div>
+    </div>
+
+    <div id="input-row">
+      <textarea
+        id="user-input"
+        placeholder="Apni takleef yahan likhein..."
+        rows="1"
+        onkeydown="handleKey(event)"
+        oninput="autoResize(this)"
+      ></textarea>
+      <button id="send-btn" onclick="sendMessage()">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5"
+          stroke-linecap="round" stroke-linejoin="round">
+          <line x1="22" y1="2" x2="11" y2="13"></line>
+          <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+        </svg>
+      </button>
+    </div>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
